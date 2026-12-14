@@ -1,6 +1,6 @@
 # IT Ticket Routing Automation System
 
-A resume-ready NLP project that helps Helpdesk teams route incoming enterprise service-desk tickets to the right support group. The system reads free-text tickets and predicts:
+A project that helps Helpdesk teams route incoming enterprise service-desk tickets to the right support group. The system reads free-text tickets and predicts:
 
 - **Support group** — Account Access and Identity, Network Operations, Endpoint Support, Software and Business Apps, Storage and Collaboration, IT Procurement, HR Systems Support, Security Operations.
 - **Issue type** — VPN, Outlook, Laptop, MFA, PostgreSQL, Printer Queue, iPhone, etc.
